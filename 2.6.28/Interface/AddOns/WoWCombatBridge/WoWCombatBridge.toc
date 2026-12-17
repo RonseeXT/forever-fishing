@@ -1,8 +1,0 @@
-## Interface: 16001
-## Title: WoWCombatBridge
-## Notes: Infinite client - unified combat macro status, independent sensor, own-bobber wait-state marker, idle-time fishing signal and sound recognition.
-## Author: WoWCombatBridge
-## Version: 2.6.28-Infinite-DualFishingMonitor
-## SavedVariables: WoWCombatBridgeSharedDB, FishingSpaceDB
-
-WoWCombatBridge.lua
